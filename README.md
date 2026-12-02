@@ -50,8 +50,8 @@ flowchart LR
       <img src="https://img.shields.io/badge/RAG-1B4F72?style=flat-square" /> <img src="https://img.shields.io/badge/Qwen2.5-0B1F33?style=flat-square" /> <img src="https://img.shields.io/badge/Polars-E5E5E5?style=flat-square&logo=polars&logoColor=black" /> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" /> <img src="https://img.shields.io/badge/EC2-232F3E?style=flat-square&logo=amazonec2&logoColor=white" /> <img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/DhanushGWU1995/FinalProject-Group1">SMS spam detection</a></h4>
-      ScamShield classifiers for SMS spam and consumer-fraud education. TF-IDF logistic regression, DistilBERT, hybrid BM25 + FAISS retrieval, LIME explanations, FastAPI, and Angular.
+      <h4><a href="https://github.com/DhanushGWU1995/FinalProject-Group1">US SMS spam guidance system</a></h4>
+      ScamShield classifiers for SMS spam and consumer-fraud guidance awareness system. TF-IDF logistic regression, DistilBERT, hybrid BM25 + FAISS retrieval, LIME explanations, FastAPI, and Angular.
       <br/><br/>
       <img src="https://img.shields.io/badge/DistilBERT-FFD21E?style=flat-square&logo=huggingface&logoColor=black" /> <img src="https://img.shields.io/badge/LIME-4A5568?style=flat-square" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
     </td>
